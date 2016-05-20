@@ -3,7 +3,7 @@ Contributions are of course very welcome, I'd just ask to follow the basic templ
 
 # Template
 
-[If applicable, link to the project related to action. Barring that, just a name](N/A)
+[If applicable, link to the project related to the action. Barring that, just a name](N/A)
 
 Suggested filename: ```example.ini```
 
