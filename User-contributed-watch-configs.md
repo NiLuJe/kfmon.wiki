@@ -1,5 +1,5 @@
 This page aims to be a repository of commonly used watch configs.
-Contributions are of course very welcome, I'd just ask to follow the basic template so people don't get lost ;).
+Contributions are of course very welcome, I simply kindly ask to follow the basic template so people don't get lost ;).
 
 # Template
 
