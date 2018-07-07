@@ -1,1 +1,1 @@
-Welcome to the KFMon WiKi!
+Welcome to the KFMon Wiki!
